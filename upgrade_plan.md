@@ -121,17 +121,3 @@ Kaggle quota: ~30 GPU-hours/week, 12-hour session limit. Plan ~1–2 runs per we
 Keep every run's `results.txt`, `train_log.txt` and `roc_curve.png` in `results/vN/`.
 
 ---
-
-## Resume / application updates after each phase
-
-- **After Phase 1:** "Identified a failure mode via paired vulnerable/patched evaluation and retrained on paired data, improving paired accuracy from 0.2% to X% while keeping F1 at Y."
-- **After Phase 2:** "Benchmarked fine-tuning against few-shot prompting and measured data-scaling behaviour (1k–5k samples)."
-- **After Phase 3:** "Deployed an interactive demo on Hugging Face Spaces."
-
-## Interview talking points to prepare
-- Why QLoRA instead of full fine-tuning (memory, cost, 0.5% trainable params)
-- Why loss only on the answer tokens
-- Why the base model scored F1 ≈ 0 but AUROC 0.62
-- What the paired test reveals and why it's hard
-- The fp16/bf16 gradient-scaler bug and how it was fixed
-- Why a balanced test set overstates real-world precision
